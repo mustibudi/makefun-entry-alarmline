@@ -5,8 +5,8 @@ import os
 from pathlib import Path
 
 LINE = (
-    "Nine more minutes — tonight-me swears he'll be in bed by nine, "
-    "and frankly that's his problem now."
+    "Nine more minutes. Last-night-me set you for 6:30 and swore "
+    "bed by ten — take it up with that liar."
 )
 
 
